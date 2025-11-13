@@ -1,0 +1,54 @@
+.about {
+  padding: 50px 60px;
+  background-color: #f8f9fa;
+  min-height: 80vh;
+}
+
+.about-section {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-section h1 {
+  font-size: 2.5rem;
+  color: #03045e;
+}
+
+.about-section span {
+  color: #0077b6;
+}
+
+.about-section p {
+  max-width: 800px;
+  margin: 20px auto;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+.mission-vision {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.mission, .vision {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  flex: 1;
+  min-width: 280px;
+  max-width: 450px;
+}
+
+.mission h2, .vision h2 {
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+.mission p, .vision p {
+  color: #333;
+  line-height: 1.6;
+}
